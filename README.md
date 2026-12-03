@@ -1,113 +1,39 @@
+# I'm San
+
+### A viber gooners
+
+- 🔭 I'm currently working on **random things**
+
+- 🌱 I'm currently learning **anything**
+
+- 💬 Ask me about **anything**
+
+- ⚡ Fun fact **nothing fun about me**
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · ikhsannulhadi</sub></p>
-<h1>San</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img
+  src="https://count.getloli.com/@ikhsannulhadi?theme=cat-girls-yay&padding=6&offset=0&align=top&scale=1&pixelated=1&darkmode=auto"
+  alt="Profile Visitors"
+/>
 
-<p><a href="https://github.com/ikhsannulhadi">GitHub</a> &nbsp;·&nbsp; <a href="https://sanyume.vercel.app">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/43442029?u=3762bc3251917238c8dde19b2610129b7f2ff1cd&amp;v=4" width="180" alt="San GitHub avatar" />
-</td>
-</tr>
-</table>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Java · TypeScript · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 2 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>45 contributions · 10 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>45</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ikhsannulhadi/ikhsannulhadi/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/ikhsannulhadi/ikhsannulhadi/output/github-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/ikhsannulhadi/ikhsannulhadi/output/github-snake.svg"
+  />
+</picture>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ikhsannulhadi"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="San GitHub proof metrics" />
-</picture></a>
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=java,gradle,maven,html,css,javascript,vue,git,github,vscode,idea,mysql,sqlite,vercel,cloudflare,docker,linux&width=900" alt="Languages and Technologies" />
 </p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&repos=ikhsannulhadi%2FSan-Essentials&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&repos=ikhsannulhadi%2FSan-Essentials&v=recruiter-projects-1&mode=dark" width="100%" alt="San selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/ikhsannulhadi/San-Essentials">San-Essentials</a></h3>
-<p>Essentials command &amp; Utility for modded Minecraft server.</p>
-<p><sub>Java · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/ikhsannulhadi/San-Essentials">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="San technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>59% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>23% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>PowerShell</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ikhsannulhadi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F43442029%3Fu%3D3762bc3251917238c8dde19b2610129b7f2ff1cd%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="San contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/ikhsannulhadi">GitHub</a><br /><a href="https://sanyume.vercel.app">Website</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>San · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ikhsannulhadi">GitSkins</a></sub></p>
